@@ -1,10 +1,18 @@
 Features
 <ul>
+ <li>Claims</li>
+ <li>AdminClaims</li>
  <li>Autoclaiming</li>
  <li>Claim Borders</li>
  <li>Trusts</li> 
  <li>Friends</li>
 </ul>
+
+<h2>Claims</h2>
+<p>Claims will protect land against other players from placing, breaking, and interacting with blocks in an area once claimed. In order to start claiming either get a pair of autoclaiming boots(see below) or use /lp claim and it will claim the current chunk the player is standing in. </p>
+
+<h2>AdminClaims</h2>
+<p>AdminClaims are similar to regular claims in that they protect against placing, breaking, and block interaction but they are not owned by a single player. AdminClaims also have the ability to add blocks that are able to be interacted with using /lp addinteractable. </p>
 
 <h2><a name = "autoclaim">Autoclaiming</a></h2>
 <p>In order to start autoclaiming you have to make a pair of autoclaiming boots. To make these you have to right click a pair of leather boots on an enchanting table with 10 levels of experience. Then all you have to do is just equip the boots and you will claim land as you move around. These boots will take 3 durability per claim.</p>
