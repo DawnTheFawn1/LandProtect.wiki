@@ -1,28 +1,41 @@
-/landprotect - Base command for all subcommands and tells the user the author and version of this plugin. Also tells the player the help command that shows all other commands.
-Aliases: /landprotect, /lp
+/landprotect - Base command for all subcommands and tells the user the author and version of this plugin. Also tells the player the help command that shows all other commands.  
+Aliases: /landprotect, /lp  
 Permission: none.
 
+***
+
 /lp help - shows all commands, their usage, aliases, description, permission, and whether or not the player has access to that command.
-Aliases: /lp help
+Aliases: /lp help  
 Permission: landprotect.help.command
 
-/lp claim - claims the current chunk the player is standing in if not claimed and hasn't reached the claim limit.
-Aliases: /lp claim
+***
+
+/lp claim - claims the current chunk the player is standing in if not claimed and hasn't reached the claim limit.  
+Aliases: /lp claim  
 Permission: landprotect.claim.command
 
-/lp unclaim - unclaims the current chunk the player is standing in if claimed and removes all trusts added to it.
-Aliases: /lp unclaim
+***
+
+/lp unclaim - unclaims the current chunk the player is standing in if claimed and removes all trusts added to it.  
+Aliases: /lp unclaim  
 Permission: landprotect.unclaim.command
 
-/lp adminclaim - claims the current chunk the player is standing in as an adminclaim if not claimed.
-Aliases: /lp adminclaim
+***
+
+/lp adminclaim - claims the current chunk the player is standing in as an adminclaim if not claimed.  
+Aliases: /lp adminclaim  
 Permission: landprotect.adminclaim.command
 
-/lp removeadminclaim - removes the current chunk the player is standing in from being an adminclaim.
-Aliases: /lp removeadminclaim
+***
+
+/lp removeadminclaim - removes the current chunk the player is standing in from being an adminclaim.  
+Aliases: /lp removeadminclaim  
 Permission: landprotect.removeadminclaim.command
 
-/lp removeclaim - forcefully removes the current chunk the player is standing in from being claimed. Only works on player claims.
-Aliases: /lp removeclaim
+***
+
+/lp removeclaim - forcefully removes the current chunk the player is standing in from being claimed. Only works on player claims.  
+Aliases: /lp removeclaim  
 Permission: landprotect.removeclaim.command
 
+***
