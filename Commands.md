@@ -11,6 +11,7 @@
 * <a href = "#addinteractable">addinteractable</a>
 * <a href = "#removeinteractable">removeinteractable</a>
 * <a href = "#listinteractables">listinteractables</a>
+* <a href = "#reload">reload</a>
 
 <code>/landprotect</code> - Base command for all subcommands and tells the user the author and version of this plugin. Also tells the player the help command that shows all other commands.  
 Aliases: /landprotect, /lp  
