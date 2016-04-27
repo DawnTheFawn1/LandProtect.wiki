@@ -9,7 +9,7 @@ Features
 </ul>
 
 <h2>Claims</h2>
-<p>Claims will protect land against other players from placing, breaking, and interacting with blocks in an area once claimed. In order to start claiming either get a pair of autoclaiming boots(see below) or use /lp claim and it will claim the current chunk the player is standing in. Players with the permission landprotect.claim.bypass will bypass all player claims.</p>
+<p>Claims will protect land against other players from placing, breaking, and interacting with blocks in an area once claimed. In order to start claiming either get a pair of autoclaiming boots(see below) or use /lp claim and it will claim the current chunk the player is standing in. Players with the permission landprotect.claim.bypass will bypass all player claims. Claims can also have a limit which is set by the permission option <code>claimlimit<code>. With no option set or 0 will set the player to have unlimited claims.</p>
 
 <h2>AdminClaims</h2>
 <p>AdminClaims are similar to regular claims in that they protect against placing, breaking, and block interaction but they are not owned by a single player. AdminClaims also have the ability to add blocks that are able to be interacted with using /lp addinteractable. Players with the permission landprotect.adminclaim.bypass will have access to adminclaims</p>
