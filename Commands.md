@@ -1,3 +1,5 @@
+* <a href = "#removeclaim">removeclaim</a>
+
 /landprotect - Base command for all subcommands and tells the user the author and version of this plugin. Also tells the player the help command that shows all other commands.  
 Aliases: /landprotect, /lp  
 Permission: none.
@@ -34,7 +36,7 @@ Permission: landprotect.removeadminclaim.command
 
 ***
 
-/lp removeclaim - forcefully removes the current chunk the player is standing in from being claimed. Only works on player claims.  
+<a name = "removeclaim">/lp removeclaim - forcefully removes the current chunk the player is standing in from being claimed. Only works on player claims.</a>  
 Aliases: /lp removeclaim  
 Permission: landprotect.removeclaim.command
 
